@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FASHIONLAS | Luxury Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">FASHIONLAS</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Shop</a></li>
+                    <li><a href="about.html">Brand Story</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <button id="cart-btn" class="cart-icon">
+                    🛒
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content fade-in">
+            <h1>The Art of Elegance</h1>
+            <p>Discover our exclusive collection of meticulously crafted luxury garments.</p>
+            <a href="#shop" class="btn-primary">Explore Collection</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="shop" class="products-section container">
+        <h2 class="section-title fade-in">Latest Arrivals</h2>
+        <div id="product-list" class="product-grid">
+            <!-- Products will be injected here via JavaScript -->
+        </div>
+    </section>
+
+    <!-- Cart Overlay & Drawer -->
+    <div id="cart-overlay" class="cart-overlay"></div>
+    <div id="cart-drawer" class="cart-drawer">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button id="close-cart" class="close-cart">&times;</button>
+        </div>
+        <div id="cart-items-container" class="cart-items">
+            <!-- Cart items will be injected here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cart-total-price">$0.00</span>
+            </div>
+            <a href="checkout.html" class="btn-primary btn-checkout">Proceed to Checkout</a>
+        </div>
+    </div>
+
+    <!-- AI Concierge (Chat UI) -->
+    <button id="chat-fab" class="chat-fab">✨</button>
+    <div id="chat-window" class="chat-window">
+        <div class="chat-header">
+            <h3>AI Concierge</h3>
+            <button id="close-chat" style="color:var(--color-gold); font-size:1.2rem;">&times;</button>
+        </div>
+        <div id="chat-body" class="chat-body">
+            <!-- Chat messages will appear here -->
+        </div>
+        <div class="chat-footer">
+            <input type="text" id="chat-input" placeholder="Ask about sizing, materials...">
+            <button id="chat-send">➤</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container fade-in">
+            <h2 style="font-family: var(--font-editorial); margin-bottom: 1rem;">FASHIONLAS</h2>
+            <p style="font-size: 0.9rem; color: #aaa;">&copy; 2026 Fashionlas. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

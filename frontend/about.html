@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FASHIONLAS | About Me</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">FASHIONLAS</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Shop</a></li>
+                    <li><a href="about.html">About Me</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <button id="cart-btn" class="cart-icon">
+                    🛒
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Editorial Section -->
+    <section class="editorial-section container" style="margin-top: 80px;">
+        <div class="editorial-grid">
+            <div class="editorial-text fade-in">
+                <h2>About Me</h2>
+                <p>Hello, I'm <strong>Asim Kumar</strong>, the creator and visionary behind FASHIONLAS. My passion lies
+                    in redefining modern luxury by blending timeless craftsmanship with avant-garde minimalism.</p>
+                <p>Feel free to reach out to me directly at <a href="mailto:[EMAIL_ADDRESS]"
+                        style="color: var(--color-gold); text-decoration: underline;">asim.101043@gmail.com</a> for
+                    bespoke
+                    requests or styling advice.</p>
+            </div>
+            <div class="editorial-image fade-in" style="transition-delay: 200ms;">
+                <img src="asim.jpeg" alt="Asim Kumar"
+                    style="border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Overlay & Drawer -->
+    <div id="cart-overlay" class="cart-overlay"></div>
+    <div id="cart-drawer" class="cart-drawer">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button id="close-cart" class="close-cart">&times;</button>
+        </div>
+        <div id="cart-items-container" class="cart-items">
+            <!-- Cart items will be injected here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cart-total-price">$0.00</span>
+            </div>
+            <a href="checkout.html" class="btn-primary btn-checkout">Proceed to Checkout</a>
+        </div>
+    </div>
+
+    <!-- AI Concierge (Chat UI) -->
+    <button id="chat-fab" class="chat-fab">✨</button>
+    <div id="chat-window" class="chat-window">
+        <div class="chat-header">
+            <h3>AI Concierge</h3>
+            <button id="close-chat" style="color:var(--color-gold); font-size:1.2rem;">&times;</button>
+        </div>
+        <div id="chat-body" class="chat-body">
+        </div>
+        <div class="chat-footer">
+            <input type="text" id="chat-input" placeholder="Ask about sizing, materials...">
+            <button id="chat-send">➤</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container fade-in">
+            <h2 style="font-family: var(--font-editorial); margin-bottom: 1rem;">FASHIONLAS</h2>
+            <p style="font-size: 0.9rem; color: #aaa;">&copy; 2026 Fashionlas. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
