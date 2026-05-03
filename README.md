@@ -1,4 +1,5 @@
 # FASHIONLAS Luxury E-commerce
+<img width="800" height="450" alt="Vibecoding-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/fb4a09a7-d0e5-49b9-af2b-a96117d1b1c9" />
 
 FASHIONLAS is a cohesive, multi-page luxury fashion website featuring a modern storefront, an editorial "About Me" page, a contact system, and a Python-powered AI Concierge.
 
